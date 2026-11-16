@@ -1,0 +1,156 @@
+[
+  {
+    "booking_id": "B001",
+    "customer_name": "David Cohen",
+    "room_id": "R001",
+    "booking_date": "2026-11-16",
+    "start_time": "10:30",
+    "players": "5",
+    "total_price": 320.0,
+    "status": "Cancelled",
+    "cancellation_fee": 80.0
+  },
+  {
+    "booking_id": "B002",
+    "customer_name": "Sarah Levi",
+    "room_id": "R001",
+    "booking_date": "2026-11-14",
+    "start_time": "11:15",
+    "players": 6,
+    "total_price": 621.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B003",
+    "customer_name": "Moshe Israel",
+    "room_id": "R002",
+    "booking_date": "2026-11-14",
+    "start_time": "10:00",
+    "players": 5,
+    "total_price": 675.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B004",
+    "customer_name": "Rachel Mizrahi",
+    "room_id": "R003",
+    "booking_date": "2026-11-15",
+    "start_time": "14:00",
+    "players": 8,
+    "total_price": 612.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B005",
+    "customer_name": "Daniel Peretz",
+    "room_id": "R002",
+    "booking_date": "2026-11-16",
+    "start_time": "16:00",
+    "players": 3,
+    "total_price": 360.0,
+    "status": "Cancelled",
+    "cancellation_fee": 90.0
+  },
+  {
+    "booking_id": "B006",
+    "customer_name": "Noa Levi",
+    "room_id": "R001",
+    "booking_date": "2026-11-17",
+    "start_time": "18:00",
+    "players": 5,
+    "total_price": 360.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B007",
+    "customer_name": "David Cohen",
+    "room_id": "R003",
+    "booking_date": "2026-11-17",
+    "start_time": "18:00",
+    "players": 10,
+    "total_price": 765.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B008",
+    "customer_name": "Eli Shalom",
+    "room_id": "R001",
+    "booking_date": "2026-11-18",
+    "start_time": "12:00",
+    "players": 2,
+    "total_price": 160.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B009",
+    "customer_name": "blah",
+    "room_id": "R001",
+    "booking_date": "2027-11-14",
+    "start_time": "10:15",
+    "players": 6,
+    "total_price": 432.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B010",
+    "customer_name": "blah",
+    "room_id": "R001",
+    "booking_date": "2027-11-14",
+    "start_time": "11:30",
+    "players": 6,
+    "total_price": 432.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B011",
+    "customer_name": "blah",
+    "room_id": "R001",
+    "booking_date": "2027-11-14",
+    "start_time": "13:30",
+    "players": 6,
+    "total_price": 432.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B012",
+    "customer_name": "blah",
+    "room_id": "R001",
+    "booking_date": "2027-11-15",
+    "start_time": "10:00",
+    "players": 6,
+    "total_price": 432.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B013",
+    "customer_name": "blah2",
+    "room_id": "R001",
+    "booking_date": "2028-02-29",
+    "start_time": "12:00",
+    "players": 5,
+    "total_price": 360.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B014",
+    "customer_name": "blah4",
+    "room_id": "R001",
+    "booking_date": "2027-11-30",
+    "start_time": "12:00",
+    "players": 5,
+    "total_price": 360.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  }
+]

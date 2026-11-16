@@ -10,16 +10,16 @@ class Room:
         self.price_per_player = price_per_player
         self.is_active = is_active
     
-    def activate():
+    def activate(self):
         self.is_active = True
     
-    def deactivate():
+    def deactivate(self):
         self.is_active = False
     
-    def is_valid_players(players):
+    def is_valid_players(self,players):
         return players>=self.min_players and players<=self.max_players
     
-    def to_dict():
+    def to_dict(self):
         return {"room_id":self.room_id,"name":self.name,\
             "difficulty":self.difficulty,"duration":self.duration,\
                 "min_players":self.min_players,"max_players":self.max_players,\
