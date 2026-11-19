@@ -28,7 +28,7 @@ class Booking:
     
     @classmethod
     def from_dict(cls,data):
-        return Booking(data["booking_id"],data["costumer_name"],\
+        return Booking(data["booking_id"],data["customer_name"],\
             data["room_id"],data["booking_date"],data["start_time"],\
             data["players"],data["total_price"],data["status"],data["cancellation_fee"])
         

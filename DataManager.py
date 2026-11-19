@@ -1,4 +1,6 @@
 import json
+from Booking import Booking
+from Room import Room
 
 class DataManager:
     rooms_file = "rooms.json"
@@ -8,7 +10,10 @@ class DataManager:
         try:
             with open(self.rooms_file,"r",encoding="utf-8") as js:
                 rooms = json.load(js)
-            return rooms
+                new_val = []
+                for room in rooms:
+                    new_val.append(Room.from_dict(room))
+                return new_val
         except FileNotFoundError:
             with open(self.rooms_file,"w",encoding="utf-8") as js:
                 json.dump([],js)
@@ -18,7 +23,10 @@ class DataManager:
         try:
             with open(self.bookings_file,"r",encoding="utf-8") as js:
                 bookings = json.load(js)
-            return bookings
+                new_val = []
+                for booking in bookings:
+                    new_val.append(Booking.from_dict(booking))
+                return new_val
         except FileNotFoundError:
             with open(self.bookings_file,"w",encoding="utf-8") as js:
                 json.dump([],js)

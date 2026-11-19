@@ -242,7 +242,7 @@ class EscapeRoomSystem:
     def _show_all_bookings(self, bookings_list):
         booking_counter = 1
         for booking in bookings_list:
-            print(f"===booking number {booking_counter}===")
+            print(f"""        ===booking number {booking_counter}===""")
             self._show_booking(booking)
             booking_counter += 1
 
